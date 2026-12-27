@@ -1,0 +1,39 @@
+# OntoRAG build/query tooling on a modern, pinned Python — regardless of host Python.
+#
+#   docker compose build                                   # build the tooling image
+#   docker compose run --rm build                          # (re)generate the dataset
+#   docker compose run --rm check                          # validate it
+#   docker compose run --rm query tools/query.py "What does the Prone condition do?"
+#
+# The default embedding provider is `hashed` (no server). For real vectors set
+# PROVIDER=ollama and run an ollama server on the host (nomic-embed-text).
+
+services:
+  build:
+    build:
+      context: .
+      dockerfile: tools/Dockerfile
+    image: srd52-ontorag-tools:latest
+    volumes:
+      - .:/work
+      - ../dndsrd5.2_markdown:/corpus:ro     # source corpus, read-only
+      - ../rpg-schema-ext:/schemas-ext:ro     # optional: the srd52 extension, for reuse matching
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      PROVIDER: ${PROVIDER:-hashed}
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      SRD52_EXT_TTL: /schemas-ext/srd52-rpg-orag.ttl
+    entrypoint: ["sh", "tools/build_all.sh", "/corpus"]
+
+  check:
+    image: srd52-ontorag-tools:latest
+    volumes:
+      - .:/work
+    entrypoint: ["python", "tools/check.py"]
+
+  query:
+    image: srd52-ontorag-tools:latest
+    volumes:
+      - .:/work
+    command: ["tools/query.py", "What does the Prone condition do?"]

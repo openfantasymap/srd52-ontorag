@@ -1,0 +1,51 @@
+name: Check dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - name: Fetch rpg-schema and its SRD 5.2 extension
+        run: |
+          mkdir -p /tmp/schemas
+          curl -fsSL -o /tmp/schemas/rpg-schema.ttl https://raw.githubusercontent.com/rpg-schema/rpg-schema.github.io/refs/heads/main/src/data/rpg-schema.ttl
+          curl -fsSL -o /tmp/schemas/srd52-rpg-orag.ttl https://raw.githubusercontent.com/rpg-schema/dnd-srd-52/main/public/srd52-rpg-orag.ttl
+      - name: Turtle, rpg/srd52 terms, JSON Schemas, alignment
+        env:
+          RPG_SCHEMA_TTL: /tmp/schemas/rpg-schema.ttl
+          SRD52_EXT_TTL: /tmp/schemas/srd52-rpg-orag.ttl
+        run: python tools/check.py
+      - name: Pack registry and provenance
+        run: python tools/compose.py --validate
+
+  reproducible:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - name: Fetch the corpus at the recorded commit
+        run: |
+          COMMIT=$(python -c "import json; print(json.load(open('content/sources.json'))['srd-5.2']['corpus_commit'])")
+          git clone https://github.com/openfantasymap/dndsrd5.2_markdown.git ../dndsrd5.2_markdown
+          git -C ../dndsrd5.2_markdown checkout "$COMMIT"
+      - name: Rebuild (committed page map and reuse map) and compare
+        run: |
+          tools/build_all.sh ../dndsrd5.2_markdown
+          git diff --stat -- . ':!manifest.json' ':!embeddings/config.json'
+          git diff --exit-code -- . ':!manifest.json' ':!embeddings/config.json'

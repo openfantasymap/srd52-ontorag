@@ -1,0 +1,51 @@
+{
+  "srd-5.2": {
+    "title": "System Reference Document 5.2",
+    "path": "DND-SRD-5.2-CC.md",
+    "corpus_repo": "https://github.com/openfantasymap/dndsrd5.2_markdown",
+    "corpus_commit": "6a3547c1d625fb125fbbcb8ded563f5beff197a8",
+    "status": "converted",
+    "srd_version": "5.2",
+    "license": "CC-BY-4.0",
+    "attribution": "This work includes material from the System Reference Document 5.2 (“SRD 5.2”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+    "sha256": "5d07ed94f82bd6d8499c69d2a38c1e411172f75d2981e1f3f8e7ac8397b9f300",
+    "bytes": 1526924,
+    "chunks": 2287,
+    "concatenation_of": [
+      "src/00_Legal.md",
+      "src/01_PlayingTheGame.md",
+      "src/02_CharacterCreation.md",
+      "src/03_Classes/00_Classes.md",
+      "src/03_Classes/01_Barbarian.md",
+      "src/03_Classes/02_Bard.md",
+      "src/03_Classes/03_Cleric.md",
+      "src/03_Classes/04_Druid.md",
+      "src/03_Classes/05_Fighter.md",
+      "src/03_Classes/06_Monk.md",
+      "src/03_Classes/07_Paladin.md",
+      "src/03_Classes/08_Ranger.md",
+      "src/03_Classes/09_Rogue.md",
+      "src/03_Classes/10_Sorcerer.md",
+      "src/03_Classes/11_Warlock.md",
+      "src/03_Classes/12_Wizard.md",
+      "src/04_CharacterOrigins.md",
+      "src/05_Feats.md",
+      "src/06_Equipment.md",
+      "src/07_Spells.md",
+      "src/08_RulesGlossary.md",
+      "src/09_GameplayToolbox.md",
+      "src/10_MagicItems.md",
+      "src/11_Monsters.md",
+      "src/12_MonstersA-Z.md",
+      "src/13_Animals.md"
+    ],
+    "page_source": {
+      "file": "SRD_CC_v5.2.pdf",
+      "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.pdf",
+      "sha256": "cf18e1f88a360646940b6fada63fd1bd04c1c02581ca668a9115c2f4577bf8aa",
+      "pages": 361,
+      "page_label_equals_index": true,
+      "mapping": "ontology/_extract/pages.json (tools/page_map.py)"
+    }
+  }
+}

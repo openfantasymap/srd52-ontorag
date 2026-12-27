@@ -1,0 +1,791 @@
+{
+ "source": {
+  "file": "DND-SRD-5.2-CC.md",
+  "sha256": "5d07ed94f82bd6d8499c69d2a38c1e411172f75d2981e1f3f8e7ac8397b9f300",
+  "src_files": [
+   "src/00_Legal.md",
+   "src/01_PlayingTheGame.md",
+   "src/02_CharacterCreation.md",
+   "src/03_Classes/00_Classes.md",
+   "src/03_Classes/01_Barbarian.md",
+   "src/03_Classes/02_Bard.md",
+   "src/03_Classes/03_Cleric.md",
+   "src/03_Classes/04_Druid.md",
+   "src/03_Classes/05_Fighter.md",
+   "src/03_Classes/06_Monk.md",
+   "src/03_Classes/07_Paladin.md",
+   "src/03_Classes/08_Ranger.md",
+   "src/03_Classes/09_Rogue.md",
+   "src/03_Classes/10_Sorcerer.md",
+   "src/03_Classes/11_Warlock.md",
+   "src/03_Classes/12_Wizard.md",
+   "src/04_CharacterOrigins.md",
+   "src/05_Feats.md",
+   "src/06_Equipment.md",
+   "src/07_Spells.md",
+   "src/08_RulesGlossary.md",
+   "src/09_GameplayToolbox.md",
+   "src/10_MagicItems.md",
+   "src/11_Monsters.md",
+   "src/12_MonstersA-Z.md",
+   "src/13_Animals.md"
+  ],
+  "concatenation_verified": true
+ },
+ "pages": {
+  "located_lines": 10976,
+  "available": true,
+  "entities_with_page": 1658
+ },
+ "counts": {
+  "Ability": 6,
+  "Armor": 13,
+  "Background": 4,
+  "Class": 12,
+  "ClassFeature": 258,
+  "Condition": 15,
+  "Contagion": 3,
+  "DamageType": 13,
+  "Feat": 17,
+  "Gear": 84,
+  "Language": 19,
+  "MagicItem": 243,
+  "Monster": 329,
+  "Mount": 8,
+  "Poison": 14,
+  "RuleTerm": 159,
+  "Skill": 18,
+  "Species": 9,
+  "Spell": 339,
+  "Subclass": 12,
+  "Tool": 25,
+  "Trap": 8,
+  "Vehicle": 12,
+  "Weapon": 38
+ },
+ "total": 1658,
+ "heading_fixups": [
+  {
+   "line": 1600,
+   "heading": "Level 3: Primal Knowledge",
+   "from": 3,
+   "to": 4
+  },
+  {
+   "line": 2933,
+   "heading": "Level 19: Epic Boon",
+   "from": 3,
+   "to": 4
+  },
+  {
+   "line": 3214,
+   "heading": "As a Multiclass Character",
+   "from": 2,
+   "to": 4
+  },
+  {
+   "line": 3933,
+   "heading": "Level 17: Thief's Reflexes",
+   "from": 3,
+   "to": 4
+  },
+  {
+   "line": 5385,
+   "heading": "Soldier",
+   "from": 2,
+   "to": 4
+  },
+  {
+   "line": 9871,
+   "heading": "Freezing Sphere",
+   "from": 3,
+   "to": 4
+  }
+ ],
+ "parse_failures": [],
+ "markdown_differs_from_pdf": [
+  {
+   "id": "monster/archmage",
+   "label": "Archmage",
+   "page": 302,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Wizard), Neutral",
+    "Small Elemental, Chaotic Neutral",
+    "Medium or Small Humanoid (Wizard), Neutral"
+   ]
+  },
+  {
+   "id": "monster/djinni",
+   "label": "Djinni",
+   "page": 277,
+   "markdown": "Large Elemental (Genie), Chaotic Good",
+   "pdf_candidates": []
+  },
+  {
+   "id": "monster/druid",
+   "label": "Druid",
+   "page": 279,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Druid), Neutral",
+    "Large Elemental, Neutral",
+    "Medium Fey, Neutral"
+   ]
+  },
+  {
+   "id": "monster/homunculus",
+   "label": "Homunculus",
+   "page": 296,
+   "markdown": "Small Construct, Neutral",
+   "pdf_candidates": [
+    "Tiny Construct, Neutral"
+   ]
+  },
+  {
+   "id": "monster/imp",
+   "label": "Imp",
+   "page": 297,
+   "markdown": "Small Fiend (Devil), Lawful Evil",
+   "pdf_candidates": [
+    "Large Fiend (Devil), Lawful Evil",
+    "Tiny Fiend (Devil), Lawful Evil"
+   ]
+  },
+  {
+   "id": "monster/mage",
+   "label": "Mage",
+   "page": 302,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Wizard), Neutral",
+    "Small Elemental, Chaotic Neutral",
+    "Medium or Small Humanoid (Wizard), Neutral"
+   ]
+  },
+  {
+   "id": "monster/priest-acolyte",
+   "label": "Priest Acolyte",
+   "page": 313,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Cleric), Neutral",
+    "Medium or Small Humanoid (Cleric), Neutral"
+   ]
+  },
+  {
+   "id": "monster/priest",
+   "label": "Priest",
+   "page": 313,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Cleric), Neutral",
+    "Medium or Small Humanoid (Cleric), Neutral"
+   ]
+  },
+  {
+   "id": "monster/pseudodragon",
+   "label": "Pseudodragon",
+   "page": 313,
+   "markdown": "Small Dragon, Neutral Good",
+   "pdf_candidates": [
+    "Tiny Dragon, Neutral Good"
+   ]
+  },
+  {
+   "id": "monster/quasit",
+   "label": "Quasit",
+   "page": 314,
+   "markdown": "Small Fiend (Demon), Chaotic Evil",
+   "pdf_candidates": [
+    "Tiny Fiend (Demon), Chaotic Evil",
+    "Huge Dragon (Chromatic), Chaotic Evil",
+    "Large Dragon (Chromatic), Chaotic Evil"
+   ]
+  },
+  {
+   "id": "monster/sphinx-of-wonder",
+   "label": "Sphinx of Wonder",
+   "page": 324,
+   "markdown": "Small Celestial, Lawful Good",
+   "pdf_candidates": [
+    "Tiny Celestial, Lawful Good"
+   ]
+  },
+  {
+   "id": "monster/sprite",
+   "label": "Sprite",
+   "page": 326,
+   "markdown": "Small Fey, Neutral Good",
+   "pdf_candidates": [
+    "Tiny Fey, Neutral Good"
+   ]
+  },
+  {
+   "id": "monster/stirge",
+   "label": "Stirge",
+   "page": 326,
+   "markdown": "Small Monstrosity, Unaligned",
+   "pdf_candidates": [
+    "Tiny Monstrosity, Unaligned",
+    "Large Construct, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/werebear",
+   "label": "Werebear",
+   "page": 334,
+   "markdown": "Small Monstrosity, Neutral Good",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Neutral Good"
+   ]
+  },
+  {
+   "id": "monster/wereboar",
+   "label": "Wereboar",
+   "page": 335,
+   "markdown": "Small Monstrosity, Neutral Evil",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Neutral Evil"
+   ]
+  },
+  {
+   "id": "monster/wererat",
+   "label": "Wererat",
+   "page": 335,
+   "markdown": "Small Monstrosity, Lawful Evil",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Lawful Evil"
+   ]
+  },
+  {
+   "id": "monster/weretiger",
+   "label": "Weretiger",
+   "page": 336,
+   "markdown": "Small Monstrosity, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Neutral"
+   ]
+  },
+  {
+   "id": "monster/werewolf",
+   "label": "Werewolf",
+   "page": 336,
+   "markdown": "Small Monstrosity, Chaotic Evil",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Chaotic Evil",
+    "Medium Dragon (Chromatic), Chaotic Evil",
+    "Huge Dragon (Chromatic), Chaotic Evil"
+   ]
+  },
+  {
+   "id": "monster/will-o-wisp",
+   "label": "Will-o'-Wisp",
+   "page": 338,
+   "markdown": "Small Undead, Chaotic Evil",
+   "pdf_candidates": [
+    "Gargantuan Dragon (Chromatic), Chaotic Evil",
+    "Tiny Undead, Chaotic Evil"
+   ]
+  },
+  {
+   "id": "monster/swarm-of-crawling-claws",
+   "label": "Swarm of Crawling Claws",
+   "page": 275,
+   "markdown": "Medium Undead, Neutral Evil",
+   "pdf_candidates": [
+    "Medium Swarm of Tiny Undead, Neutral Evil",
+    "Medium Monstrosity, Neutral Evil"
+   ]
+  },
+  {
+   "id": "monster/cat",
+   "label": "Cat",
+   "page": 343,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/flying-snake",
+   "label": "Flying Snake",
+   "page": 345,
+   "markdown": "Small Monstrosity, Unaligned",
+   "pdf_candidates": [
+    "Small Beast, Unaligned",
+    "Huge Beast, Unaligned",
+    "Tiny Monstrosity, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/lizard",
+   "label": "Lizard",
+   "page": 354,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Medium Beast, Unaligned",
+    "Medium Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/owl",
+   "label": "Owl",
+   "page": 354,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Medium Beast, Unaligned",
+    "Medium Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/piranha",
+   "label": "Piranha",
+   "page": 355,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Large Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/rat",
+   "label": "Rat",
+   "page": 356,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/raven",
+   "label": "Raven",
+   "page": 356,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/scorpion",
+   "label": "Scorpion",
+   "page": 357,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/seahorse",
+   "label": "Seahorse",
+   "page": 357,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/spider",
+   "label": "Spider",
+   "page": 357,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/swarm-of-insects",
+   "label": "Swarm of Insects",
+   "page": 358,
+   "markdown": "Medium Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Swarm of Tiny Beasts, Unaligned",
+    "Large Swarm of Tiny Beasts, Unaligned",
+    "Medium Swarm of Tiny Beasts, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/swarm-of-piranhas",
+   "label": "Swarm of Piranhas",
+   "page": 358,
+   "markdown": "Medium Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Swarm of Tiny Beasts, Unaligned",
+    "Large Swarm of Tiny Beasts, Unaligned",
+    "Medium Swarm of Tiny Beasts, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/venomous-snake",
+   "label": "Venomous Snake",
+   "page": 360,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Huge Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Huge Beast (Dinosaur), Unaligned"
+   ]
+  },
+  {
+   "id": "monster/weasel",
+   "label": "Weasel",
+   "page": 361,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Medium Beast, Unaligned"
+   ]
+  }
+ ],
+ "skipped_by_rule": [
+  {
+   "line": 6843,
+   "heading": "Feed per day",
+   "why": "service/upkeep row, not an item"
+  },
+  {
+   "line": 6848,
+   "heading": "Stabling per day",
+   "why": "service/upkeep row, not an item"
+  },
+  {
+   "line": 1596,
+   "heading": "Level 3: Barbarian Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 1799,
+   "heading": "Level 3: Bard Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 2142,
+   "heading": "Level 3: Cleric Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 2511,
+   "heading": "Level 3: Druid Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 2899,
+   "heading": "Level 3: Fighter Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 3084,
+   "heading": "Level 3: Monk Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 3308,
+   "heading": "Level 3: Paladin Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 3578,
+   "heading": "Level 3: Ranger Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 3827,
+   "heading": "Level 3: Rogue Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 4055,
+   "heading": "Level 3: Sorcerer Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 4484,
+   "heading": "Level 3: Warlock Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  },
+  {
+   "line": 4978,
+   "heading": "Level 3: Wizard Subclass",
+   "why": "subclass-choice placeholder, not a feature"
+  }
+ ],
+ "label_clashes": [
+  {
+   "label": "Darkness",
+   "ids": [
+    "rule/darkness",
+    "spell/darkness"
+   ]
+  },
+  {
+   "label": "Darkvision",
+   "ids": [
+    "rule/darkvision",
+    "spell/darkvision"
+   ]
+  },
+  {
+   "label": "Expertise",
+   "ids": [
+    "rule/expertise",
+    "class-feature/bard-expertise",
+    "class-feature/ranger-expertise",
+    "class-feature/rogue-expertise"
+   ]
+  },
+  {
+   "label": "Reach",
+   "ids": [
+    "rule/reach",
+    "rule/reach-property"
+   ]
+  },
+  {
+   "label": "Resistance",
+   "ids": [
+    "rule/resistance",
+    "spell/resistance"
+   ]
+  },
+  {
+   "label": "Acid",
+   "ids": [
+    "damage-type/acid",
+    "gear/acid"
+   ]
+  },
+  {
+   "label": "Halfling",
+   "ids": [
+    "language/halfling",
+    "species/halfling"
+   ]
+  },
+  {
+   "label": "Orc",
+   "ids": [
+    "language/orc",
+    "species/orc"
+   ]
+  },
+  {
+   "label": "Thieves' Cant",
+   "ids": [
+    "language/thieves-cant",
+    "class-feature/rogue-thieves-cant"
+   ]
+  },
+  {
+   "label": "Druidic",
+   "ids": [
+    "language/druidic",
+    "class-feature/druid-druidic"
+   ]
+  },
+  {
+   "label": "Shield",
+   "ids": [
+    "armor/shield",
+    "spell/shield"
+   ]
+  },
+  {
+   "label": "Ammunition",
+   "ids": [
+    "rule/ammunition-property",
+    "gear/ammunition"
+   ]
+  },
+  {
+   "label": "Light",
+   "ids": [
+    "rule/light-property",
+    "spell/light"
+   ]
+  },
+  {
+   "label": "Slow",
+   "ids": [
+    "rule/slow-mastery",
+    "spell/slow"
+   ]
+  },
+  {
+   "label": "Spell Scroll",
+   "ids": [
+    "gear/spell-scroll",
+    "magic-item/spell-scroll"
+   ]
+  },
+  {
+   "label": "Camel",
+   "ids": [
+    "mount/camel",
+    "monster/camel"
+   ]
+  },
+  {
+   "label": "Elephant",
+   "ids": [
+    "mount/elephant",
+    "monster/elephant"
+   ]
+  },
+  {
+   "label": "Mastiff",
+   "ids": [
+    "mount/mastiff",
+    "monster/mastiff"
+   ]
+  },
+  {
+   "label": "Mule",
+   "ids": [
+    "mount/mule",
+    "monster/mule"
+   ]
+  },
+  {
+   "label": "Pony",
+   "ids": [
+    "mount/pony",
+    "monster/pony"
+   ]
+  },
+  {
+   "label": "Warhorse",
+   "ids": [
+    "mount/warhorse",
+    "monster/warhorse"
+   ]
+  },
+  {
+   "label": "Unarmored Defense",
+   "ids": [
+    "class-feature/barbarian-unarmored-defense",
+    "class-feature/monk-unarmored-defense"
+   ]
+  },
+  {
+   "label": "Weapon Mastery",
+   "ids": [
+    "class-feature/barbarian-weapon-mastery",
+    "class-feature/fighter-weapon-mastery",
+    "class-feature/paladin-weapon-mastery",
+    "class-feature/ranger-weapon-mastery",
+    "class-feature/rogue-weapon-mastery"
+   ]
+  },
+  {
+   "label": "Ability Score Improvement",
+   "ids": [
+    "class-feature/barbarian-ability-score-improvement",
+    "class-feature/bard-ability-score-improvement",
+    "class-feature/cleric-ability-score-improvement",
+    "class-feature/druid-ability-score-improvement",
+    "class-feature/fighter-ability-score-improvement",
+    "class-feature/monk-ability-score-improvement",
+    "class-feature/paladin-ability-score-improvement",
+    "class-feature/ranger-ability-score-improvement",
+    "class-feature/rogue-ability-score-improvement",
+    "class-feature/sorcerer-ability-score-improvement",
+    "class-feature/warlock-ability-score-improvement",
+    "class-feature/wizard-ability-score-improvement",
+    "feat/ability-score-improvement"
+   ]
+  },
+  {
+   "label": "Extra Attack",
+   "ids": [
+    "class-feature/barbarian-extra-attack",
+    "class-feature/fighter-extra-attack",
+    "class-feature/monk-extra-attack",
+    "class-feature/paladin-extra-attack",
+    "class-feature/ranger-extra-attack"
+   ]
+  },
+  {
+   "label": "Improved Brutal Strike",
+   "ids": [
+    "class-feature/barbarian-improved-brutal-strike",
+    "class-feature/barbarian-improved-brutal-strike-level-17"
+   ]
+  },
+  {
+   "label": "Epic Boon",
+   "ids": [
+    "class-feature/barbarian-epic-boon",
+    "class-feature/bard-epic-boon",
+    "class-feature/cleric-epic-boon",
+    "class-feature/druid-epic-boon",
+    "class-feature/fighter-epic-boon",
+    "class-feature/monk-epic-boon",
+    "class-feature/paladin-epic-boon",
+    "class-feature/ranger-epic-boon",
+    "class-feature/rogue-epic-boon",
+    "class-feature/sorcerer-epic-boon",
+    "class-feature/warlock-epic-boon",
+    "class-feature/wizard-epic-boon"
+   ]
+  },
+  {
+   "label": "Spellcasting",
+   "ids": [
+    "class-feature/bard-spellcasting",
+    "class-feature/cleric-spellcasting",
+    "class-feature/druid-spellcasting",
+    "class-feature/paladin-spellcasting",
+    "class-feature/ranger-spellcasting",
+    "class-feature/sorcerer-spellcasting",
+    "class-feature/wizard-spellcasting"
+   ]
+  },
+  {
+   "label": "Channel Divinity",
+   "ids": [
+    "class-feature/cleric-channel-divinity",
+    "class-feature/paladin-channel-divinity"
+   ]
+  },
+  {
+   "label": "Druid",
+   "ids": [
+    "class/druid",
+    "monster/druid"
+   ]
+  },
+  {
+   "label": "Fighting Style",
+   "ids": [
+    "class-feature/fighter-fighting-style",
+    "class-feature/paladin-fighting-style",
+    "class-feature/ranger-fighting-style"
+   ]
+  },
+  {
+   "label": "Evasion",
+   "ids": [
+    "class-feature/monk-evasion",
+    "class-feature/rogue-evasion"
+   ]
+  }
+ ],
+ "warnings": [
+  "spell 'Freedom of Movement': stray characters before a field in the source (line 9863): 'kj**Duration:** 1 hour'"
+ ]
+}

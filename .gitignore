@@ -1,0 +1,8 @@
+# The dataset artifacts (ontology index, chunks, vectors, manifest) are the POINT
+# of this repo — they are committed, not ignored. Only transient junk is ignored.
+__pycache__/
+*.pyc
+.DS_Store
+oxidb/
+*.tmp
+*.pdf

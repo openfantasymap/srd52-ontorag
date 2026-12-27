@@ -1,0 +1,11 @@
+{
+  "provider": "hashed",
+  "model": "hashed-bow-v1",
+  "dim": 256,
+  "metric": "cosine",
+  "normalized": true,
+  "input": "chunk.text",
+  "entity_input": "\"<label> (<tags[0]>): <summary>\"",
+  "built_at": "2026-12-27T08:45:53+00:00",
+  "note": "Query vectors MUST be produced with this same provider+model and L2-normalized."
+}

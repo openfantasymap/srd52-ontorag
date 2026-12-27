@@ -1,0 +1,16 @@
+{
+  "_comment": "Namespace prefixes used across this dataset. `srd52:` holds this dataset's instances and classes; `rpg:` aligns with the rpg-schema TTRPG ontology (catalog slug: 'rpg'). A consumer can rewrite the rpg/srd52 base IRIs to match its own deployment.",
+  "srd52": "https://www.fantasymaps.org/srd52-ontorag/id/",
+  "rpg": "http://www.rpg-schema.org/1.0/",
+  "schema": "https://schema.org/",
+  "dc": "http://purl.org/dc/terms/",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#",
+  "orp": "https://ontorag.org/provenance#",
+  "oa": "http://www.w3.org/ns/oa#",
+  "prov": "http://www.w3.org/ns/prov#"
+}

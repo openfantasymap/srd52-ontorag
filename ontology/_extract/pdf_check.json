@@ -1,0 +1,353 @@
+{
+ "pdf": "SRD_CC_v5.2.pdf",
+ "checked": 928,
+ "differences": [
+  {
+   "id": "monster/archmage",
+   "label": "Archmage",
+   "page": 302,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Wizard), Neutral",
+    "Small Elemental, Chaotic Neutral",
+    "Medium or Small Humanoid (Wizard), Neutral"
+   ]
+  },
+  {
+   "id": "monster/djinni",
+   "label": "Djinni",
+   "page": 277,
+   "markdown": "Large Elemental (Genie), Chaotic Good",
+   "pdf_candidates": []
+  },
+  {
+   "id": "monster/druid",
+   "label": "Druid",
+   "page": 279,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Druid), Neutral",
+    "Large Elemental, Neutral",
+    "Medium Fey, Neutral"
+   ]
+  },
+  {
+   "id": "monster/homunculus",
+   "label": "Homunculus",
+   "page": 296,
+   "markdown": "Small Construct, Neutral",
+   "pdf_candidates": [
+    "Tiny Construct, Neutral"
+   ]
+  },
+  {
+   "id": "monster/imp",
+   "label": "Imp",
+   "page": 297,
+   "markdown": "Small Fiend (Devil), Lawful Evil",
+   "pdf_candidates": [
+    "Large Fiend (Devil), Lawful Evil",
+    "Tiny Fiend (Devil), Lawful Evil"
+   ]
+  },
+  {
+   "id": "monster/mage",
+   "label": "Mage",
+   "page": 302,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Wizard), Neutral",
+    "Small Elemental, Chaotic Neutral",
+    "Medium or Small Humanoid (Wizard), Neutral"
+   ]
+  },
+  {
+   "id": "monster/priest-acolyte",
+   "label": "Priest Acolyte",
+   "page": 313,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Cleric), Neutral",
+    "Medium or Small Humanoid (Cleric), Neutral"
+   ]
+  },
+  {
+   "id": "monster/priest",
+   "label": "Priest",
+   "page": 313,
+   "markdown": "Small Humanoid, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Humanoid (Cleric), Neutral",
+    "Medium or Small Humanoid (Cleric), Neutral"
+   ]
+  },
+  {
+   "id": "monster/pseudodragon",
+   "label": "Pseudodragon",
+   "page": 313,
+   "markdown": "Small Dragon, Neutral Good",
+   "pdf_candidates": [
+    "Tiny Dragon, Neutral Good"
+   ]
+  },
+  {
+   "id": "monster/quasit",
+   "label": "Quasit",
+   "page": 314,
+   "markdown": "Small Fiend (Demon), Chaotic Evil",
+   "pdf_candidates": [
+    "Tiny Fiend (Demon), Chaotic Evil",
+    "Huge Dragon (Chromatic), Chaotic Evil",
+    "Large Dragon (Chromatic), Chaotic Evil"
+   ]
+  },
+  {
+   "id": "monster/sphinx-of-wonder",
+   "label": "Sphinx of Wonder",
+   "page": 324,
+   "markdown": "Small Celestial, Lawful Good",
+   "pdf_candidates": [
+    "Tiny Celestial, Lawful Good"
+   ]
+  },
+  {
+   "id": "monster/sprite",
+   "label": "Sprite",
+   "page": 326,
+   "markdown": "Small Fey, Neutral Good",
+   "pdf_candidates": [
+    "Tiny Fey, Neutral Good"
+   ]
+  },
+  {
+   "id": "monster/stirge",
+   "label": "Stirge",
+   "page": 326,
+   "markdown": "Small Monstrosity, Unaligned",
+   "pdf_candidates": [
+    "Tiny Monstrosity, Unaligned",
+    "Large Construct, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/werebear",
+   "label": "Werebear",
+   "page": 334,
+   "markdown": "Small Monstrosity, Neutral Good",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Neutral Good"
+   ]
+  },
+  {
+   "id": "monster/wereboar",
+   "label": "Wereboar",
+   "page": 335,
+   "markdown": "Small Monstrosity, Neutral Evil",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Neutral Evil"
+   ]
+  },
+  {
+   "id": "monster/wererat",
+   "label": "Wererat",
+   "page": 335,
+   "markdown": "Small Monstrosity, Lawful Evil",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Lawful Evil"
+   ]
+  },
+  {
+   "id": "monster/weretiger",
+   "label": "Weretiger",
+   "page": 336,
+   "markdown": "Small Monstrosity, Neutral",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Neutral"
+   ]
+  },
+  {
+   "id": "monster/werewolf",
+   "label": "Werewolf",
+   "page": 336,
+   "markdown": "Small Monstrosity, Chaotic Evil",
+   "pdf_candidates": [
+    "Medium or Small Monstrosity (Lycanthrope), Chaotic Evil",
+    "Medium Dragon (Chromatic), Chaotic Evil",
+    "Huge Dragon (Chromatic), Chaotic Evil"
+   ]
+  },
+  {
+   "id": "monster/will-o-wisp",
+   "label": "Will-o'-Wisp",
+   "page": 338,
+   "markdown": "Small Undead, Chaotic Evil",
+   "pdf_candidates": [
+    "Gargantuan Dragon (Chromatic), Chaotic Evil",
+    "Tiny Undead, Chaotic Evil"
+   ]
+  },
+  {
+   "id": "monster/swarm-of-crawling-claws",
+   "label": "Swarm of Crawling Claws",
+   "page": 275,
+   "markdown": "Medium Undead, Neutral Evil",
+   "pdf_candidates": [
+    "Medium Swarm of Tiny Undead, Neutral Evil",
+    "Medium Monstrosity, Neutral Evil"
+   ]
+  },
+  {
+   "id": "monster/cat",
+   "label": "Cat",
+   "page": 343,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/flying-snake",
+   "label": "Flying Snake",
+   "page": 345,
+   "markdown": "Small Monstrosity, Unaligned",
+   "pdf_candidates": [
+    "Small Beast, Unaligned",
+    "Huge Beast, Unaligned",
+    "Tiny Monstrosity, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/lizard",
+   "label": "Lizard",
+   "page": 354,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Medium Beast, Unaligned",
+    "Medium Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/owl",
+   "label": "Owl",
+   "page": 354,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Medium Beast, Unaligned",
+    "Medium Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/piranha",
+   "label": "Piranha",
+   "page": 355,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Large Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/rat",
+   "label": "Rat",
+   "page": 356,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/raven",
+   "label": "Raven",
+   "page": 356,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/scorpion",
+   "label": "Scorpion",
+   "page": 357,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/seahorse",
+   "label": "Seahorse",
+   "page": 357,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/spider",
+   "label": "Spider",
+   "page": 357,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Large Beast, Unaligned",
+    "Tiny Beast, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/swarm-of-insects",
+   "label": "Swarm of Insects",
+   "page": 358,
+   "markdown": "Medium Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Swarm of Tiny Beasts, Unaligned",
+    "Large Swarm of Tiny Beasts, Unaligned",
+    "Medium Swarm of Tiny Beasts, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/swarm-of-piranhas",
+   "label": "Swarm of Piranhas",
+   "page": 358,
+   "markdown": "Medium Beast, Unaligned",
+   "pdf_candidates": [
+    "Medium Swarm of Tiny Beasts, Unaligned",
+    "Large Swarm of Tiny Beasts, Unaligned",
+    "Medium Swarm of Tiny Beasts, Unaligned"
+   ]
+  },
+  {
+   "id": "monster/venomous-snake",
+   "label": "Venomous Snake",
+   "page": 360,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Huge Beast (Dinosaur), Unaligned",
+    "Medium Beast, Unaligned",
+    "Huge Beast (Dinosaur), Unaligned"
+   ]
+  },
+  {
+   "id": "monster/weasel",
+   "label": "Weasel",
+   "page": 361,
+   "markdown": "Small Beast, Unaligned",
+   "pdf_candidates": [
+    "Tiny Beast, Unaligned",
+    "Medium Beast, Unaligned"
+   ]
+  }
+ ]
+}

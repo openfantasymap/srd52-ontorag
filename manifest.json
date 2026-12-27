@@ -1,0 +1,414 @@
+{
+  "ontorag": "0.1",
+  "dataset": {
+    "id": "srd52",
+    "name": "SRD 5.2 — OntoRAG (5e-compatible rules reference)",
+    "version": "0.1.0",
+    "license": "CC-BY-4.0",
+    "attribution": "This work includes material from the System Reference Document 5.2 (“SRD 5.2”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+    "source_repo": "https://github.com/openfantasymap/dndsrd5.2_markdown",
+    "built_at": "2026-12-27T08:45:53+00:00",
+    "builder": "tools/build.py"
+  },
+  "ontology": {
+    "format": "text/turtle",
+    "graph": "ontology/world.ttl",
+    "entity_index": "ontology/entities.jsonl",
+    "prefixes": "ontology/prefixes.json",
+    "properties_index": "ontology/properties.jsonl",
+    "base_iri": "https://www.fantasymaps.org/srd52-ontorag/id/",
+    "aligns_with": [
+      {
+        "slug": "rpg",
+        "role": "schema",
+        "namespace": "http://www.rpg-schema.org/1.0/",
+        "source": "https://raw.githubusercontent.com/rpg-schema/rpg-schema.github.io/refs/heads/main/src/data/rpg-schema.ttl"
+      },
+      {
+        "slug": "rpg-srd52",
+        "role": "schema",
+        "extends": "rpg",
+        "namespace": "https://www.rpg-schema.org/srd/5.2/",
+        "source": "https://raw.githubusercontent.com/rpg-schema/dnd-srd-52/main/public/srd52-rpg-orag.ttl"
+      },
+      {
+        "slug": "schemaorg",
+        "role": "vocabulary"
+      },
+      {
+        "slug": "dublincore",
+        "role": "vocabulary"
+      },
+      {
+        "slug": "foaf",
+        "role": "vocabulary"
+      }
+    ],
+    "dataset_vocabulary": {
+      "prefix": "srdo",
+      "namespace": "https://www.fantasymaps.org/srd52-ontorag/vocab#",
+      "note": "terms in neither rpg nor rpg-srd52: candidates for the srd52 extension"
+    },
+    "counts": {
+      "entities": 1659,
+      "by_type": {
+        "AbilityCheck": 1,
+        "AbilityScore": 6,
+        "Action": 13,
+        "ActionType": 3,
+        "Animal": 94,
+        "Armor": 13,
+        "AttackRoll": 1,
+        "Background": 4,
+        "ClassFeature": 258,
+        "Condition": 15,
+        "Contagion": 3,
+        "DamageType": 13,
+        "EquipmentItem": 84,
+        "Feat": 17,
+        "Language": 19,
+        "MagicItem": 243,
+        "Monster": 235,
+        "Mount": 8,
+        "Poison": 14,
+        "RuleSet": 1,
+        "RuleSetClass": 12,
+        "RuleTerm": 130,
+        "SavingThrowRoll": 2,
+        "SenseType": 4,
+        "Skill": 18,
+        "Species": 9,
+        "Spell": 339,
+        "Subclass": 12,
+        "Tool": 25,
+        "Tracker": 5,
+        "Trap": 8,
+        "Vehicle": 12,
+        "Weapon": 38
+      }
+    },
+    "classes": {
+      "AbilityCheck": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/AbilityCheck",
+        "count": 1,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "AbilityScore": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/AbilityScore",
+        "count": 6,
+        "dataset_classes": [
+          "Ability"
+        ]
+      },
+      "Action": {
+        "iri": "http://www.rpg-schema.org/1.0/Action",
+        "count": 13,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "ActionType": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/ActionType",
+        "count": 3,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "Animal": {
+        "iri": "http://www.rpg-schema.org/1.0/Animal",
+        "count": 94,
+        "dataset_classes": [
+          "Monster"
+        ]
+      },
+      "Armor": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Armor",
+        "count": 13,
+        "dataset_classes": [
+          "Armor"
+        ]
+      },
+      "AttackRoll": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/AttackRoll",
+        "count": 1,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "Background": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Background",
+        "count": 4,
+        "dataset_classes": [
+          "Background"
+        ]
+      },
+      "ClassFeature": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/ClassFeature",
+        "count": 258,
+        "dataset_classes": [
+          "ClassFeature"
+        ]
+      },
+      "Condition": {
+        "iri": "http://www.rpg-schema.org/1.0/Condition",
+        "count": 15,
+        "dataset_classes": [
+          "Condition"
+        ]
+      },
+      "Contagion": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Contagion",
+        "count": 3,
+        "dataset_classes": [
+          "Contagion"
+        ]
+      },
+      "DamageType": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/DamageType",
+        "count": 13,
+        "dataset_classes": [
+          "DamageType"
+        ]
+      },
+      "EquipmentItem": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/EquipmentItem",
+        "count": 84,
+        "dataset_classes": [
+          "Gear"
+        ]
+      },
+      "Feat": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Feat",
+        "count": 17,
+        "dataset_classes": [
+          "Feat"
+        ]
+      },
+      "Language": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Language",
+        "count": 19,
+        "dataset_classes": [
+          "Language"
+        ]
+      },
+      "MagicItem": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#MagicItem",
+        "count": 243,
+        "dataset_classes": [
+          "MagicItem"
+        ]
+      },
+      "Monster": {
+        "iri": "http://www.rpg-schema.org/1.0/Monster",
+        "count": 235,
+        "dataset_classes": [
+          "Monster"
+        ]
+      },
+      "Mount": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Mount",
+        "count": 8,
+        "dataset_classes": [
+          "Mount"
+        ]
+      },
+      "Poison": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Poison",
+        "count": 14,
+        "dataset_classes": [
+          "Poison"
+        ]
+      },
+      "RuleSet": {
+        "iri": "http://www.rpg-schema.org/1.0/RuleSet",
+        "count": 1,
+        "dataset_classes": [
+          "RuleSet"
+        ]
+      },
+      "RuleSetClass": {
+        "iri": "http://www.rpg-schema.org/1.0/RuleSetClass",
+        "count": 12,
+        "dataset_classes": [
+          "Class"
+        ]
+      },
+      "RuleTerm": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#RuleTerm",
+        "count": 130,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "SavingThrowRoll": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/SavingThrowRoll",
+        "count": 2,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "SenseType": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/SenseType",
+        "count": 4,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "Skill": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Skill",
+        "count": 18,
+        "dataset_classes": [
+          "Skill"
+        ]
+      },
+      "Species": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Species",
+        "count": 9,
+        "dataset_classes": [
+          "Species"
+        ]
+      },
+      "Spell": {
+        "iri": "http://www.rpg-schema.org/1.0/Spell",
+        "count": 339,
+        "dataset_classes": [
+          "Spell"
+        ]
+      },
+      "Subclass": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Subclass",
+        "count": 12,
+        "dataset_classes": [
+          "Subclass"
+        ]
+      },
+      "Tool": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Tool",
+        "count": 25,
+        "dataset_classes": [
+          "Tool"
+        ]
+      },
+      "Tracker": {
+        "iri": "http://www.rpg-schema.org/1.0/Tracker",
+        "count": 5,
+        "dataset_classes": [
+          "RuleTerm"
+        ]
+      },
+      "Trap": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Trap",
+        "count": 8,
+        "dataset_classes": [
+          "Trap"
+        ]
+      },
+      "Vehicle": {
+        "iri": "https://www.fantasymaps.org/srd52-ontorag/vocab#Vehicle",
+        "count": 12,
+        "dataset_classes": [
+          "Vehicle"
+        ]
+      },
+      "Weapon": {
+        "iri": "https://www.rpg-schema.org/srd/5.2/Weapon",
+        "count": 38,
+        "dataset_classes": [
+          "Weapon"
+        ]
+      }
+    },
+    "reuse": {
+      "file": "ontology/_extract/reuse.json",
+      "individuals": 91
+    },
+    "extraction": {
+      "method": "deterministic (tools/extract_srd.py), no language model",
+      "report": "ontology/_extract/report.json"
+    },
+    "provenance": {
+      "vocabulary": "https://ontorag.org/provenance#",
+      "attested_in": "entities[].attestedIn / orp:attestedIn — packs whose text mentions the entity",
+      "defined_in": "entities[].definedIn / orp:definedIn — pack the entity is defined in",
+      "mentions": "orp:Mention per entity: SectionSelector (heading path), RFC 5147 line fragment on the markdown, PageSelector on the official PDF",
+      "graph_block": "tools/provenance.py (regenerable block in world.ttl)"
+    }
+  },
+  "content": {
+    "format": "application/x-ndjson",
+    "chunks_glob": "content/chunks/*.jsonl",
+    "sources": "content/sources.json",
+    "books": "content/books.json",
+    "chunking": {
+      "strategy": "heading+entry+window",
+      "target_tokens": 320,
+      "overlap_tokens": 48,
+      "token_heuristic": "words*1.3",
+      "entry_units": [
+        "Background",
+        "ClassFeature",
+        "Condition",
+        "Contagion",
+        "Feat",
+        "Gear",
+        "MagicItem",
+        "Monster",
+        "Poison",
+        "RuleTerm",
+        "Species",
+        "Spell",
+        "Tool",
+        "Trap"
+      ],
+      "file_order": "definition first: chunks sorted by the mention count of the most-mentioned entity they define (desc), then chapter (Rules Glossary > Equipment > Classes > Character Origins > Feats > Spells > Magic Items > Monsters A–Z > Animals > Gameplay Toolbox > Playing the Game > Character Creation > Monsters), then document order; seq keeps document order"
+    },
+    "pages": {
+      "source": "official SRD 5.2 PDF",
+      "sha256": "cf18e1f88a360646940b6fada63fd1bd04c1c02581ca668a9115c2f4577bf8aa",
+      "label_equals_index": true
+    },
+    "counts": {
+      "documents": 1,
+      "chunks": 2287,
+      "books": 1
+    }
+  },
+  "embeddings": {
+    "config": "embeddings/config.json",
+    "vectors_glob": "embeddings/vectors/*.jsonl",
+    "provider": "hashed",
+    "model": "hashed-bow-v1",
+    "dim": 256,
+    "metric": "cosine",
+    "normalized": true,
+    "alignment": "by_id",
+    "counts": {
+      "vectors": 2287,
+      "entity_vectors": 1659
+    },
+    "entity_vectors_glob": "embeddings/entities/*.jsonl"
+  },
+  "schema": {
+    "manifest": "https://ontorag.org/vocab/dataset/0.1/manifest.schema.json",
+    "chunk": "https://ontorag.org/vocab/dataset/0.1/chunk.schema.json",
+    "embedding": "https://ontorag.org/vocab/dataset/0.1/embedding.schema.json",
+    "entity": "https://ontorag.org/vocab/dataset/0.1/entity.schema.json"
+  },
+  "composition": {
+    "model": "packs",
+    "version": "0.1",
+    "unit": "source document",
+    "registry": "content/books.json",
+    "dependency": "orp:requires",
+    "core": [
+      "srd-5.2"
+    ],
+    "scope": "chunks/vectors are in scope iff their pack is in the selected packs; an entity is in scope iff its attestedIn intersects them, or it is a spine entity (definedIn empty). For access control use the held packs as they are; for a coherent world, close them over orp:requires first. Rules: https://ontorag.org/provenance/#packs",
+    "tool": "tools/compose.py",
+    "counts": {
+      "packs": 1
+    }
+  }
+}

@@ -1,0 +1,673 @@
+{
+ "extension": {
+  "sha256": "a42ac6cfb001acbdb91e3421e2cb3771bba5fd5dc7697ae39966ee48dbc2e331",
+  "url": "https://raw.githubusercontent.com/rpg-schema/dnd-srd-52/main/public/srd52-rpg-orag.ttl"
+ },
+ "notes": [
+  "class-feature/barbarian-extra-attack: extension individual https://www.rpg-schema.org/srd/5.2/ExtraAttack is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/bard-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/cleric-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/druid-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/fighter-extra-attack: extension individual https://www.rpg-schema.org/srd/5.2/ExtraAttack is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/monk-extra-attack: extension individual https://www.rpg-schema.org/srd/5.2/ExtraAttack is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/paladin-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/paladin-extra-attack: extension individual https://www.rpg-schema.org/srd/5.2/ExtraAttack is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/ranger-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/ranger-extra-attack: extension individual https://www.rpg-schema.org/srd/5.2/ExtraAttack is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/sorcerer-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead",
+  "class-feature/wizard-spellcasting: extension individual https://www.rpg-schema.org/srd/5.2/SpellcastingFeature is generic (the SRD has one per class); linked with skos:broadMatch instead"
+ ],
+ "reuse": {
+  "_broad": {
+   "class-feature/barbarian-extra-attack": "https://www.rpg-schema.org/srd/5.2/ExtraAttack",
+   "class-feature/bard-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature",
+   "class-feature/cleric-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature",
+   "class-feature/druid-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature",
+   "class-feature/fighter-extra-attack": "https://www.rpg-schema.org/srd/5.2/ExtraAttack",
+   "class-feature/monk-extra-attack": "https://www.rpg-schema.org/srd/5.2/ExtraAttack",
+   "class-feature/paladin-extra-attack": "https://www.rpg-schema.org/srd/5.2/ExtraAttack",
+   "class-feature/paladin-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature",
+   "class-feature/ranger-extra-attack": "https://www.rpg-schema.org/srd/5.2/ExtraAttack",
+   "class-feature/ranger-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature",
+   "class-feature/sorcerer-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature",
+   "class-feature/wizard-spellcasting": "https://www.rpg-schema.org/srd/5.2/SpellcastingFeature"
+  },
+  "ability/charisma": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Charisma",
+   "match": "name",
+   "types": [
+    "srd52:AbilityScore"
+   ]
+  },
+  "ability/constitution": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Constitution",
+   "match": "name",
+   "types": [
+    "srd52:AbilityScore"
+   ]
+  },
+  "ability/dexterity": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Dexterity",
+   "match": "name",
+   "types": [
+    "srd52:AbilityScore"
+   ]
+  },
+  "ability/intelligence": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Intelligence",
+   "match": "name",
+   "types": [
+    "srd52:AbilityScore"
+   ]
+  },
+  "ability/strength": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Strength",
+   "match": "name",
+   "types": [
+    "srd52:AbilityScore"
+   ]
+  },
+  "ability/wisdom": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Wisdom",
+   "match": "name",
+   "types": [
+    "srd52:AbilityScore"
+   ]
+  },
+  "background/acolyte": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Acolyte",
+   "match": "name",
+   "types": [
+    "srd52:Background"
+   ]
+  },
+  "background/criminal": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Criminal",
+   "match": "name",
+   "types": [
+    "srd52:Background"
+   ]
+  },
+  "background/sage": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Sage",
+   "match": "name",
+   "types": [
+    "srd52:Background"
+   ]
+  },
+  "background/soldier": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Soldier",
+   "match": "name",
+   "types": [
+    "srd52:Background"
+   ]
+  },
+  "class-feature/barbarian-rage": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Rage",
+   "match": "name",
+   "types": [
+    "srd52:ClassFeature"
+   ]
+  },
+  "class-feature/wizard-arcane-recovery": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/ArcaneRecovery",
+   "match": "name",
+   "types": [
+    "srd52:ClassFeature"
+   ]
+  },
+  "class/barbarian": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Barbarian",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/bard": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Bard",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/cleric": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Cleric",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/druid": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Druid",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/fighter": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Fighter",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/monk": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Monk",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/paladin": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Paladin",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/ranger": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Ranger",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/rogue": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Rogue",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/sorcerer": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Sorcerer",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/warlock": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Warlock",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "class/wizard": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Wizard",
+   "match": "name",
+   "types": [
+    "rpg:RuleSetClass"
+   ]
+  },
+  "condition/blinded": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Blinded",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/charmed": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Charmed",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/deafened": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Deafened",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/frightened": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Frightened",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/grappled": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Grappled",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/incapacitated": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Incapacitated",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/invisible": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Invisible",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/paralyzed": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Paralyzed",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/poisoned": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Poisoned",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/prone": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Prone",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/restrained": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Restrained",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/stunned": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Stunned",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "condition/unconscious": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Unconscious",
+   "match": "name",
+   "types": [
+    "rpg:Condition"
+   ]
+  },
+  "feat/alert": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/AlertFeat",
+   "match": "name",
+   "types": [
+    "srd52:Feat"
+   ]
+  },
+  "feat/savage-attacker": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/SavageAttacker",
+   "match": "name",
+   "types": [
+    "srd52:Feat"
+   ]
+  },
+  "rule/ability-check": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/AbilityCheckRoll",
+   "match": "manual",
+   "types": [
+    "srd52:AbilityCheck"
+   ]
+  },
+  "rule/action": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/ActionEconomyAction",
+   "match": "name",
+   "types": [
+    "srd52:ActionType"
+   ]
+  },
+  "rule/armor-class": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/ArmorClassTracker",
+   "match": "name",
+   "types": [
+    "rpg:Tracker"
+   ]
+  },
+  "rule/attack": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/AttackAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/attack-roll": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/AttackRollDef",
+   "match": "manual",
+   "types": [
+    "srd52:AttackRoll"
+   ]
+  },
+  "rule/bonus-action": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/BonusActionType",
+   "match": "name",
+   "types": [
+    "srd52:ActionType"
+   ]
+  },
+  "rule/dash": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/DashAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/death-saving-throw": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/DeathSavingThrow",
+   "match": "manual",
+   "types": [
+    "srd52:SavingThrowRoll"
+   ]
+  },
+  "rule/disengage": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/DisengageAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/dodge": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/DodgeAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/experience-points": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/ExperiencePoints",
+   "match": "name",
+   "types": [
+    "rpg:Tracker"
+   ]
+  },
+  "rule/help": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/HelpAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/heroic-inspiration": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/HeroicInspirationTracker",
+   "match": "name",
+   "types": [
+    "rpg:Tracker"
+   ]
+  },
+  "rule/hide": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/HideAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/hit-points": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/HitPoints",
+   "match": "name",
+   "types": [
+    "rpg:Tracker"
+   ]
+  },
+  "rule/influence": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/InfluenceAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/magic": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/MagicAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/opportunity-attacks": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/OpportunityAttack",
+   "match": "manual",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/reaction": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/ReactionType",
+   "match": "name",
+   "types": [
+    "srd52:ActionType"
+   ]
+  },
+  "rule/ready": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/ReadyAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/saving-throw": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/SavingThrowRollDef",
+   "match": "manual",
+   "types": [
+    "srd52:SavingThrowRoll"
+   ]
+  },
+  "rule/search": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/SearchAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/study": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/StudyAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "rule/temporary-hit-points": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/TemporaryHitPoints",
+   "match": "name",
+   "types": [
+    "rpg:Tracker"
+   ]
+  },
+  "rule/utilize": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/UtilizeAction",
+   "match": "name",
+   "types": [
+    "rpg:Action"
+   ]
+  },
+  "skill/acrobatics": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Acrobatics",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/animal-handling": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/AnimalHandling",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/arcana": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Arcana",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/athletics": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Athletics",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/deception": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Deception",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/history": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/History",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/insight": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Insight",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/intimidation": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Intimidation",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/investigation": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Investigation",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/medicine": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Medicine",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/nature": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Nature",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/perception": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Perception",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/performance": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Performance",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/persuasion": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Persuasion",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/religion": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Religion",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/sleight-of-hand": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/SleightOfHand",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/stealth": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Stealth",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "skill/survival": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Survival",
+   "match": "name",
+   "types": [
+    "srd52:Skill"
+   ]
+  },
+  "species/dragonborn": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Dragonborn",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/dwarf": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Dwarf",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/elf": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Elf",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/gnome": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Gnome",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/goliath": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Goliath",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/halfling": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Halfling",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/human": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Human",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/orc": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Orc",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  },
+  "species/tiefling": {
+   "iri": "https://www.rpg-schema.org/srd/5.2/Tiefling",
+   "match": "name",
+   "types": [
+    "srd52:Species"
+   ]
+  }
+ }
+}
