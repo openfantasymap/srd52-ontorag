@@ -23,11 +23,13 @@ jobs:
           mkdir -p /tmp/schemas
           curl -fsSL -o /tmp/schemas/rpg-schema.ttl https://raw.githubusercontent.com/rpg-schema/rpg-schema.github.io/refs/heads/main/src/data/rpg-schema.ttl
           curl -fsSL -o /tmp/schemas/srd52-rpg-orag.ttl https://raw.githubusercontent.com/rpg-schema/dnd-srd-52/main/public/srd52-rpg-orag.ttl
+      - name: Fetch the OntoRAG dataset 0.1 JSON Schemas (ontorag/vocab; ontorag.org refuses CI runners)
+        run: git clone --depth 1 https://github.com/ontorag/vocab /tmp/vocab
       - name: Turtle, rpg/srd52 terms, JSON Schemas, alignment
         env:
           RPG_SCHEMA_TTL: /tmp/schemas/rpg-schema.ttl
           SRD52_EXT_TTL: /tmp/schemas/srd52-rpg-orag.ttl
-        run: python tools/check.py
+        run: python tools/check.py --schemas /tmp/vocab/dataset/0.1
       - name: Pack registry and provenance
         run: python tools/compose.py --validate
 
