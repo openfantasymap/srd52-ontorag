@@ -489,8 +489,22 @@ def main():
     try:
         commit = subprocess.run(["git", "-C", corpus, "rev-parse", "HEAD"], stdout=subprocess.PIPE,
                                 check=True).stdout.decode().strip()
-    except Exception:
+    except Exception:                      # no git binary: read .git directly
         commit = None
+        head = os.path.join(corpus, ".git", "HEAD")
+        if os.path.exists(head):
+            h = open(head).read().strip()
+            if h.startswith("ref: "):
+                rf = os.path.join(corpus, ".git", h[5:])
+                if os.path.exists(rf):
+                    commit = open(rf).read().strip()
+                else:
+                    packed = os.path.join(corpus, ".git", "packed-refs")
+                    for line in (open(packed).read().splitlines() if os.path.exists(packed) else []):
+                        if line.endswith(" " + h[5:]):
+                            commit = line.split()[0]
+            else:
+                commit = h
     sources = {PACK: OrderedDict([
         ("title", "System Reference Document 5.2"),
         ("path", MD_NAME),
